@@ -1,0 +1,15 @@
+{
+  "name": "ser-en-expansion",
+  "version": "1.0.0",
+  "description": "Agente de contenido y programas para Ser en Expansion",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "cors": "^2.8.5"
+  }
+}
